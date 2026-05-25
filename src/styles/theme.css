@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root {
+  --color-primary: #ff6200;
+  --color-primary-hover: #ffa268;
+  --color-peach: #ffbf96;
+
+  --color-bg: #f5f5f5;
+  --color-white: #ffffff;
+  --color-black: #000000;
+}
+
+.card {
+  @apply rounded-3xl bg-white shadow-sm;
+}
+
+.orange-gradient {
+  background: linear-gradient(180deg, #ffbf96 0%, #ff6200 100%);
+}
